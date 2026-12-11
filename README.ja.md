@@ -32,6 +32,8 @@
 | entry-point のキーと値 | `platform_adapter = "PlatformAdapter:PlatformAdapter"` | 自分のキーとクラスパス |
 | `Converter.py` の `platform=` | `"platform"` | 自分のプラットフォーム識別子 |
 
+`epsdk create adapter -n MyAdapter` で同等のスケルトンを直接生成することもできます（このテンプレートのクローンは不要）。
+
 ## 構成
 
 ```

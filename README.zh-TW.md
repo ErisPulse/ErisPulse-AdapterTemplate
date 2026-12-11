@@ -32,6 +32,8 @@
 | entry-point 鍵與值 | `platform_adapter = "PlatformAdapter:PlatformAdapter"` | 你的鍵與類別路徑 |
 | `Converter.py` 的 `platform=` | `"platform"` | 你的平台識別 |
 
+也可直接用 `epsdk create adapter -n MyAdapter` 產生同類骨架，無需複製本模板。
+
 ## 結構
 
 ```

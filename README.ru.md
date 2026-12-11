@@ -32,6 +32,8 @@
 | Ключ и значение entry-point | `platform_adapter = "PlatformAdapter:PlatformAdapter"` | ваш ключ и путь к классу |
 | `platform=` в `Converter.py` | `"platform"` | ваш идентификатор платформы |
 
+Аналогичный каркас можно создать напрямую командой `epsdk create adapter -n MyAdapter` — клонировать шаблон не нужно.
+
 ## Структура
 
 ```

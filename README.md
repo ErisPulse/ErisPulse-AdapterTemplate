@@ -32,6 +32,8 @@ Create your repository from this template, then rename:
 | entry-point key and value | `platform_adapter = "PlatformAdapter:PlatformAdapter"` | your key and class path |
 | `Converter.py` `platform=` | `"platform"` | your platform identifier |
 
+Alternatively, `epsdk create adapter -n MyAdapter` generates the same skeleton directly — no need to clone this template.
+
 ## Structure
 
 ```
